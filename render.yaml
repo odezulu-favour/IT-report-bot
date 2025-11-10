@@ -1,0 +1,22 @@
+# render.yaml (for Render.com deployment)
+services:
+  - type: web
+    name: it-report-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GMAIL_USER
+        sync: false
+      - key: GMAIL_APP_PASSWORD
+        sync: false
+      - key: YOUR_TELEGRAM_CHAT_ID
+        sync: false
+      - key: PLANT_MANAGER_EMAIL
+        value: odezulu2000@gmail.com
+      - key: YOUR_NAME
+        value: Odezulu Favour
